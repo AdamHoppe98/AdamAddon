@@ -30,6 +30,7 @@ Features\PlayerAuras.lua
 Features\Totems.lua
 Features\TrackedBuffs.lua
 Features\MissingBuffs.lua
+Features\TrackPartyBuff.lua
 Features\PowerBar.lua
 Features\ManaSpark.lua
 Features\PvPFlag.lua
